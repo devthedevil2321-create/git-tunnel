@@ -65,7 +65,7 @@ When hosting, your workspace is heavily sandboxed. Even if your guest attempts d
 ### Installation
 Clone the repository and build the binary directly:
 ```bash
-git clone https://github.com/username/git-tunnel.git
+git clone https://github.com/devthedevil2321-create/git-tunnel.git
 cd git-tunnel
 go build -o git-tunnel ./cmd/git-tunnel
 ```
